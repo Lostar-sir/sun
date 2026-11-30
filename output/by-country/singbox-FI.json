@@ -48,21 +48,21 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 03 - xiaohe",
-      "server": "2.56.120.58",
+      "server": "2.26.89.19",
       "server_port": 443,
-      "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
+      "uuid": "b8bc7065-dc18-4a1a-a376-e7385012cce9",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "addons.mozilla.org",
+        "server_name": "assets-ms-38.ecom-ai-solutions.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "6eTNHX_npN0Aque_9DzrUuEAG9l3BPwYYWHCYj4v-2U",
-          "short_id": "fa25a553"
+          "public_key": "nW0lYcH6WQFuN_CAOP4LKdZvIdxbuPWMLKxq-18KQBA",
+          "short_id": "7ad73ab960ab7556"
         }
       }
     },

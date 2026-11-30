@@ -31,18 +31,18 @@ proxies:
   servername: sun9-37.userapi.com
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
-  server: 2.56.120.58
+  server: 2.26.89.19
   port: 443
   udp: true
   type: vless
-  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  uuid: b8bc7065-dc18-4a1a-a376-e7385012cce9
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 6eTNHX_npN0Aque_9DzrUuEAG9l3BPwYYWHCYj4v-2U
-    short-id: fa25a553
-  servername: addons.mozilla.org
-  client-fingerprint: edge
+    public-key: nW0lYcH6WQFuN_CAOP4LKdZvIdxbuPWMLKxq-18KQBA
+    short-id: 7ad73ab960ab7556
+  servername: assets-ms-38.ecom-ai-solutions.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
