@@ -4,17 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
-      "server": "31.59.179.210",
+      "server": "47.254.170.95",
       "server_port": 443,
-      "uuid": "5f4052c9-180f-49a4-b99b-e8f2715e6fab",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "gr3.xt-game.top",
-        "insecure": false
-      }
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
       "type": "selector",

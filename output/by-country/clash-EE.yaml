@@ -5,18 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
-  server: 31.58.212.76
-  port: 8443
+  server: 0ae841g.ee3.h1clayd.click
+  port: 443
   udp: true
   type: vless
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  flow: xtls-rprx-vision
+  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
   tls: true
   reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-  servername: frames.larchstatic.com
-  client-fingerprint: chrome
+    public-key: Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk
+    short-id: 387cae96238a0ff2
+  servername: 0ae841g.ee3.h1clayd.click
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: c202f45df63d
 proxy-groups:
 - name: PROXIES
   type: select
