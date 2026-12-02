@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
+  server: 144.31.171.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
   server: 177.202.76.30
   port: 443
   udp: true
@@ -17,33 +30,7 @@ proxies:
     short-id: d52f9a703c9bf2d9
   servername: lesson14.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 201.58.178.207
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
-    short-id: fd417540c0fab072
-  servername: lesson2.schoolpizorbz.xyz
-  client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 03 - xiaohe
-  server: 201.58.180.66
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: U67AbvM_nYpujvh-oLUAr1uBWOCiAMc_gQ6kcI7Lw1M
-    short-id: fda0df7561508080
-  servername: lesson3.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
   server: 45.194.66.177
   port: 443
   udp: true
@@ -53,46 +40,7 @@ proxies:
   tls: true
   servername: 31tawwo0.virtual-network.lol
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
-  server: 48.102.174.147
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
-    short-id: 4e1a1a1c3d18869e
-  servername: lesson15.schoolpizorbz.xyz
-  client-fingerprint: random
-- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
-  server: 201.58.178.236
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
-    short-id: d14566fcec627162
-  servername: lesson1.schoolpizorbz.xyz
-  client-fingerprint: random
-- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
-  server: 85.117.240.238
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU
-    short-id: 9735c9b8cc6b0277
-  servername: 0d0f87t.pl9.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 08 - xiaohe
+- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
   server: 201.58.178.197
   port: 443
   udp: true
@@ -104,20 +52,84 @@ proxies:
     public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
     short-id: 0df067145606c0b0
   servername: lesson4.schoolpizorbz.xyz
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 09 - xiaohe
-  server: 82.118.22.161
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+  server: 201.58.178.207
   port: 443
   udp: true
   type: vless
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
-    short-id: fa3ea655619a3e78
-  servername: www.cloudflare.com
+    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
+    short-id: fd417540c0fab072
+  servername: lesson2.schoolpizorbz.xyz
   client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
+  server: 153.56.229.123
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU
+    short-id: 9735c9b8cc6b0277
+  servername: 0d0f87t.pl9.h1clayd.click
+  client-fingerprint: ios
+- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
+  server: lesson1.schoolpizorbz.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
+    short-id: d14566fcec627162
+  servername: lesson1.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 08 - xiaohe
+  server: 6bab49t.pl4.h1clayd.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  tls: true
+  reality-opts:
+    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
+    short-id: 3fa7061ba75a8305
+  servername: 6bab49t.pl4.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 09 - xiaohe
+  server: lesson15.schoolpizorbz.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
+    short-id: 4e1a1a1c3d18869e
+  servername: lesson15.schoolpizorbz.xyz
+  client-fingerprint: safari
+- name: 🇵🇱 波兰 (Poland) 10 - xiaohe
+  server: lesson3.schoolpizorbz.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: U67AbvM_nYpujvh-oLUAr1uBWOCiAMc_gQ6kcI7Lw1M
+    short-id: fda0df7561508080
+  servername: lesson3.schoolpizorbz.xyz
+  client-fingerprint: safari
 proxy-groups:
 - name: PROXIES
   type: select
@@ -132,6 +144,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 07 - xiaohe
   - 🇵🇱 波兰 (Poland) 08 - xiaohe
   - 🇵🇱 波兰 (Poland) 09 - xiaohe
+  - 🇵🇱 波兰 (Poland) 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -146,5 +159,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 07 - xiaohe
   - 🇵🇱 波兰 (Poland) 08 - xiaohe
   - 🇵🇱 波兰 (Poland) 09 - xiaohe
+  - 🇵🇱 波兰 (Poland) 10 - xiaohe
 rules:
 - MATCH,PROXIES
