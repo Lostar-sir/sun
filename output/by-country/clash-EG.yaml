@@ -4,24 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇳 CN 01 - xiaohe
-  server: 103.115.17.193
-  port: 8388
+- name: 🇪🇬 埃及 (Egypt) 01 - xiaohe
+  server: 38.54.59.102
+  port: 443
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: GCnvjeJ9cYheKmSm
+  password: pKEW8JPByTVTLtM
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇳 CN 01 - xiaohe
+  - 🇪🇬 埃及 (Egypt) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇳 CN 01 - xiaohe
+  - 🇪🇬 埃及 (Egypt) 01 - xiaohe
 rules:
 - MATCH,PROXIES
