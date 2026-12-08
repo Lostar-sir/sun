@@ -6,22 +6,25 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01 - xiaohe",
-      "server": "storage-finland.peregrine-sub.net",
-      "server_port": 25353,
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
-      "flow": "xtls-rprx-vision",
+      "server": "fi-hel-1.opentun.net",
+      "server_port": 8443,
+      "uuid": "faf1e445-794c-4c2d-8838-ccd886c99e8b",
       "tls": {
         "enabled": true,
-        "server_name": "storage-finland.peregrine-sub.net",
+        "server_name": "www.bing.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY",
-          "short_id": "664b92f5168dd1b4"
+          "public_key": "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA",
+          "short_id": "be7988e8"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "opentun-grpc"
       }
     },
     {
@@ -36,7 +39,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
