@@ -18,7 +18,7 @@ proxies:
   servername: betmenvpn.store
   client-fingerprint: firefox
 - name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  server: 45.145.56.45
+  server: leviko-de0840.shopingggg.ir
   port: 443
   udp: true
   type: vless
