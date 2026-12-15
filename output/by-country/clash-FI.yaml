@@ -5,29 +5,22 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - xiaohe
-  server: 178.214.125.6
-  port: 443
+  server: 65.109.182.74
+  port: 8585
   udp: true
   type: vless
-  uuid: 8e0f350a-d57a-4f59-945a-1ca52efda968
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY
-    short-id: 6172ba9cffe9c22f
-  servername: 7k2mx9qvwp.mail.ru
-  client-fingerprint: firefox
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  server: 178.17.53.51
-  port: 8443
+  server: 95.216.27.15
+  port: 2054
   udp: true
   type: vless
-  uuid: e433db5f-8e1f-4dcd-b2a1-9d81997de5ee
-  flow: xtls-rprx-vision
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
   tls: true
   reality-opts:
-    public-key: f25sygANXTpzdc9YPCwkggwSmm3piA3BluSeHdfG-hg
-  servername: www.nokia.com
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+    short-id: abc0f18b2c98bc7e
+  servername: www.google.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
