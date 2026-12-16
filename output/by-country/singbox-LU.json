@@ -4,9 +4,22 @@
   },
   "outbounds": [
     {
+      "type": "vmess",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 01 - xiaohe",
+      "server": "158.173.198.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
-      "server": "87.86.208.16",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe",
+      "server": "158.173.198.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -25,35 +38,23 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - xiaohe",
-      "server": "87.86.208.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 03 - xiaohe",
-      "server": "82.24.145.123",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe",
+      "server": "fi-pool-rw.hpdata.click",
       "server_port": 443,
-      "uuid": "98ee4378-7ea1-4578-ba6d-c3bbe1d615bb",
+      "uuid": "12755d63-ea77-4c60-ad26-0d83ae7a2fed",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ac41bet.lt1.hopnode.icu",
+        "server_name": "wargaming.net",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI",
-          "short_id": "392a64e80208ccbf"
+          "public_key": "Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc",
+          "short_id": "c28fef206ef396db"
         }
       }
     },
@@ -62,18 +63,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
-        "🇱🇹 立陶宛 (Lithuania) 02 - xiaohe",
-        "🇱🇹 立陶宛 (Lithuania) 03 - xiaohe"
+        "🇱🇺 卢森堡 (Luxembourg) 01 - xiaohe",
+        "🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe",
+        "🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
-        "🇱🇹 立陶宛 (Lithuania) 02 - xiaohe",
-        "🇱🇹 立陶宛 (Lithuania) 03 - xiaohe"
+        "🇱🇺 卢森堡 (Luxembourg) 01 - xiaohe",
+        "🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe",
+        "🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
