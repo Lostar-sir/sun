@@ -16,7 +16,7 @@ proxies:
   port: 443
   udp: true
   type: vless
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
@@ -24,28 +24,6 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
 - name: 🇵🇱 波兰 (Poland) 03 - xiaohe
-  server: 178.95.224.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
-  server: 178.95.224.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
   server: 178.95.224.8
   port: 1270
   udp: true
@@ -56,7 +34,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
+- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
+  server: 178.95.224.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
   server: 82.24.154.10
   port: 443
   udp: true
@@ -69,6 +58,17 @@ proxies:
     short-id: 4fe1be6dc5eb3a59
   servername: c739cet.pl6.hopnode.icu
   client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
+  server: 178.95.224.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
