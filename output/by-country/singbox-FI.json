@@ -14,7 +14,7 @@
     {
       "type": "vmess",
       "tag": "🇫🇮 芬兰 (Finland) 02 - xiaohe",
-      "server": "107.149.35.6",
+      "server": "107.149.35.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -27,7 +27,7 @@
     {
       "type": "vmess",
       "tag": "🇫🇮 芬兰 (Finland) 03 - xiaohe",
-      "server": "107.149.35.15",
+      "server": "107.149.35.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -49,7 +49,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
