@@ -12,15 +12,7 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  server: ot.digistoretg.ir
-  port: 8989
-  udp: true
-  type: vmess
-  uuid: 1e60c56c-43a8-43a0-a0fd-399abcf661c9
-  alterId: 0
-  cipher: auto
-- name: 🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe
+- name: 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
   server: 123.31.38.177
   port: 19999
   udp: true
@@ -33,15 +25,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe
+  - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe
+  - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
