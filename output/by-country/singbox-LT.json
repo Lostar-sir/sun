@@ -4,16 +4,24 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
-      "server": "87.86.208.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "93.115.24.245",
+      "server_port": 443,
+      "uuid": "de84ebc1-b565-4036-8bdd-5e6e3612a516",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "lt.caminoso.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "jz3Op12vkRb1rBSiTh3Qn8MA2gnTJRZRYGBfd6dL4jE",
+          "short_id": ""
+        }
       }
     },
     {
@@ -40,21 +48,17 @@
     {
       "type": "vless",
       "tag": "🇱🇹 立陶宛 (Lithuania) 03 - xiaohe",
-      "server": "93.115.24.245",
+      "server": "app.streamru19.net",
       "server_port": 443,
-      "uuid": "de84ebc1-b565-4036-8bdd-5e6e3612a516",
+      "uuid": "72bbc413-5e5a-4ccc-900e-6be220b0de03",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "lt.caminoso.com",
+        "server_name": "app.streamru19.net",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "jz3Op12vkRb1rBSiTh3Qn8MA2gnTJRZRYGBfd6dL4jE",
-          "short_id": ""
         }
       }
     },
@@ -80,23 +84,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 05 - xiaohe",
-      "server": "84.32.214.162",
-      "server_port": 443,
-      "uuid": "72bbc413-5e5a-4ccc-900e-6be220b0de03",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "app.streamru19.net",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -104,8 +91,7 @@
         "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
         "🇱🇹 立陶宛 (Lithuania) 02 - xiaohe",
         "🇱🇹 立陶宛 (Lithuania) 03 - xiaohe",
-        "🇱🇹 立陶宛 (Lithuania) 04 - xiaohe",
-        "🇱🇹 立陶宛 (Lithuania) 05 - xiaohe"
+        "🇱🇹 立陶宛 (Lithuania) 04 - xiaohe"
       ]
     },
     {
@@ -115,8 +101,7 @@
         "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
         "🇱🇹 立陶宛 (Lithuania) 02 - xiaohe",
         "🇱🇹 立陶宛 (Lithuania) 03 - xiaohe",
-        "🇱🇹 立陶宛 (Lithuania) 04 - xiaohe",
-        "🇱🇹 立陶宛 (Lithuania) 05 - xiaohe"
+        "🇱🇹 立陶宛 (Lithuania) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
