@@ -5,6 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - xiaohe
+  server: 45.92.160.85
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: 1Bao3iudBk7TXRea
+  sni: ru4-selfsni-node.nekopass.ru
+  skip-cert-verify: true
+- name: 🇦🇪 阿联酋 (UAE) 02 - xiaohe
   server: 95.174.68.18
   port: 443
   udp: true
@@ -17,7 +25,7 @@ proxies:
     short-id: c074ddac9d44e25d
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 (UAE) 02 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 03 - xiaohe
   server: 84.235.244.108
   port: 22573
   udp: true
@@ -35,6 +43,7 @@ proxy-groups:
   - AUTO
   - 🇦🇪 阿联酋 (UAE) 01 - xiaohe
   - 🇦🇪 阿联酋 (UAE) 02 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +51,6 @@ proxy-groups:
   proxies:
   - 🇦🇪 阿联酋 (UAE) 01 - xiaohe
   - 🇦🇪 阿联酋 (UAE) 02 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 03 - xiaohe
 rules:
 - MATCH,PROXIES
