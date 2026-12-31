@@ -36,7 +36,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇹 葡萄牙 (Portugal) 04 - xiaohe
-  server: 185.222.203.8
+  server: 185.222.203.17
   port: 1270
   udp: true
   type: vmess
@@ -47,7 +47,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇹 葡萄牙 (Portugal) 05 - xiaohe
-  server: 185.222.203.17
+  server: 185.222.203.8
   port: 1270
   udp: true
   type: vmess
