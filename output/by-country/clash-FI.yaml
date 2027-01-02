@@ -41,6 +41,14 @@ proxies:
     short-id: 56cf3d9448b626bf
   servername: fi-outgress.cdn.msemse.ru
   client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  server: 95.85.251.241
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 8e45bf00-1479-42fc-93b4-2afea7940557
+  sni: fi.sk33t.lol
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +57,7 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
   - 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,5 +66,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
   - 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 04 - xiaohe
 rules:
 - MATCH,PROXIES
