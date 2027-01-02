@@ -25,19 +25,6 @@ proxies:
   servername: www.ubuntu.com
   client-fingerprint: firefox
 - name: 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
-  server: 34.255.236.200
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
-  tls: true
-  servername: aws23-5f99.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
-- name: 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
   server: 151.245.149.8
   port: 1270
   udp: true
@@ -48,6 +35,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
+  server: 34.255.236.200
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  tls: true
+  servername: aws23-5f99.ir-learn.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+    headers:
+      Host: aws23-5f99.ir-learn.com
 - name: 🇮🇪 爱尔兰 (Ireland) 05 - xiaohe
   server: 3.10.88.113
   port: 443
